@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Genshin Impact Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+</head>
+
+<body onload="addTabFocus()">
+
+<header class="hero-section">
+
+    <div id="image" class="hero-banner">
+
+        <div class="overlay">
+
+            <h1 id="characterName">
+                GENSHIN IMPACT
+            </h1>
+
+            <p id="characterRole" class="subtitle">
+                Female Character Collection
+            </p>
+
+            <div class="info-box">
+
+                <img
+                id="avatar"
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCMr_1BYyLcvIG7WwurbZeIDbDT1v6vA6MlpJ2fxvzy_a3DYM7"
+                alt="Avatar">
+
+                <div>
+
+                    <h2>Interactive Gallery</h2>
+
+                    <p id="imageText">
+                        Hover or focus an image below
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<section class="gallery-section">
+
+    <h2>Character Gallery</h2>
+
+    <div class="gallery">
+
+        <img
+        src="https://i.pinimg.com/736x/f6/e1/56/f6e156c8602880e0a6e60d48d8c5b603.jpg"
+        alt="Columbina"
+        data-role="Fatui Harbinger"
+        data-description="A mysterious and powerful member of the Fatui Harbingers."
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+        <img
+        src="https://i.pinimg.com/webp85/1200x/20/0c/db/200cdb2fcfb1c68bf081a49f48e0956e.webp"
+        alt="Furina"
+        data-role="Hydro Archon"
+        data-description="The charismatic ruler of Fontaine and the Hydro Archon."
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+        <img
+        src="https://i.pinimg.com/736x/39/27/a7/3927a7aa68aa8f50f2c1317fac607f06.jpg"
+        alt="Nahida"
+        data-role="Dendro Archon"
+        data-description="The wise and gentle Archon of Sumeru."
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+        <img
+        src="https://i.pinimg.com/736x/38/80/5b/38805b1e2d2fe68e45165ca5aa893355.jpg"
+        alt="Navia"
+        data-role="President of Spina di Rosula"
+        data-description="A confident leader known for justice and elegance."
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+        <img
+        src="https://i.pinimg.com/1200x/22/2b/6a/222b6a1433624b35b0fbba7dabd0f5ee.jpg"
+        alt="Nicole"
+        data-role="Mysterious Witch"
+        data-description="An enigmatic mage whose knowledge spans worlds."
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+        <img
+        src="https://i.pinimg.com/736x/41/12/31/41123107ffcd7a58f7508ae591be03c4.jpg"
+        alt="Nilou"
+        data-role="Famous Dancer"
+        data-description="A beloved dancer from Sumeru with unmatched grace."
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+    </div>
+
+</section>
+
+</body>
+</html>
